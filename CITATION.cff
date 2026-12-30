@@ -7,6 +7,7 @@ message: |-
 type: software
 title: "GLOFITOS: Glacial lake outburst flood detection from river-level and lake-area time series"
 version: "7.5.3"
+license: BSD-3-Clause
 authors:
   - family-names: Fernández
     given-names: Rodrigo A.

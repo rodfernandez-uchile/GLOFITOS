@@ -58,6 +58,10 @@ The MATLAB application runs locally. The optional independent example check uses
 
 ## Citation and distribution
 
-The [citation metadata](CITATION.cff) identify Rodrigo A. Fernández as the author of version 7.5.3. A research citation should identify the version used for the analysis and include its version-specific DOI when available. The [rights statement](RIGHTS.md) describes the current distribution terms.
+The [citation metadata](CITATION.cff) identify Rodrigo A. Fernández as the author of version 7.5.3. A research citation should identify the version used for the analysis and include its version-specific DOI when available.
+
+## Licence
+
+GLOFITOS is distributed under the [BSD 3-Clause License](LICENSE) (`BSD-3-Clause`). The [rights statement](RIGHTS.md) describes the scope of the licence and the separate MATLAB requirements.
 
 [Manual](docs/MANUAL.md) · [Audit and limitations](docs/AUDIT.md) · [Version history](CHANGELOG.md)

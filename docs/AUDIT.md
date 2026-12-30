@@ -9,7 +9,7 @@ https://orcid.org/0000-0003-4226-6010
 
 ## Scope and evidence
 
-The audit covered the v7.4 MATLAB source across import, GUI callbacks, POT/GPD, body fitting, MAD, plots, candidate selection, reporting, Help and export. Priority was given to traceability in Tabs 9 and 10. The author verified the Tab 10 gap modes in v7.5.2 and reported a successful functional test of the v7.5.3 interface in MATLAB. The release preserves the tested MATLAB source.
+The audit covered the v7.4 MATLAB source across import, GUI callbacks, POT/GPD, body fitting, MAD, plots, candidate selection, reporting, Help and export. Priority was given to traceability in Tabs 9 and 10. The author verified the Tab 10 gap modes in v7.5.2 and reported a successful functional test of the v7.5.3 interface in MATLAB. The release preserves the tested MATLAB source. The repository includes the BSD 3-Clause License in LICENSE and records BSD-3-Clause in CITATION.cff.
 
 ## Resolved in v7.5 · Missing Raw Level
 

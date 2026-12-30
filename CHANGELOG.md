@@ -2,6 +2,7 @@
 
 ## 7.5.3 · Release
 
+- GLOFITOS is distributed under the [BSD 3-Clause License](LICENSE). The citation metadata use the SPDX identifier `BSD-3-Clause`.
 - Area, change, rate and STSI labels use workbook headers and elapsed-time evidence. Unit detection leaves the numbers unchanged.
 - Tabs 2–5 share the Tab 1 layout and open the corresponding Help topics. The diagnostic text, the illustrated manual and the bibliography describe the same calculations.
 - The Tab 8 marker description in the summary now describes the log-density test. Tab 4 explicitly uses a logarithmic survival scale. Threshold ranking, grouping and classification calculations are unchanged.

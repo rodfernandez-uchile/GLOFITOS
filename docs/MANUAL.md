@@ -1,6 +1,8 @@
 # Getting started
 
-GLOFITOS · Release v7.5.3
+GLOFITOS · Release v7.5.3 · BSD 3-Clause License (BSD-3-Clause)
+
+The LICENSE file in the program folder contains the full terms. MATLAB and its toolboxes require separate licences.
 
 ## AUTHORSHIP
 
