@@ -7,6 +7,9 @@ message: |-
 type: software
 title: "GLOFITOS: Glacial lake outburst flood detection from river-level and lake-area time series"
 version: "7.5.3"
+doi: "10.5281/zenodo.25797512"
+date-released: 2026-12-30
+repository-code: "https://github.com/rodfernandez-uchile/GLOFITOS"
 license: BSD-3-Clause
 authors:
   - family-names: Fernández

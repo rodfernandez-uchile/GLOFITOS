@@ -2,6 +2,8 @@
 
 **Release v7.5.3**
 
+[![DOI: 10.5281/zenodo.25797512](https://zenodo.org/badge/DOI/10.5281/zenodo.25797512.svg)](https://doi.org/10.5281/zenodo.25797512)
+
 GLOFITOS identifies possible glacial lake outburst floods (GLOFs) from rates of change in river level (dL/dT) or lake area (dA/dT). The application displays threshold diagnostics and links each exported candidate to its original observations. Independent evidence is necessary to establish the cause of an event.
 
 ## AUTHORSHIP
@@ -56,9 +58,11 @@ The STSI limit always uses the units of dT. A 21-day limit is 504 hours for hour
 
 The MATLAB application runs locally. The optional independent example check uses Python and openpyxl. Logs contain local paths and analysis settings. Research observations, logs, exports and the rationale for study-specific parameters belong in the private study record.
 
-## Citation and distribution
+## How to cite GLOFITOS
 
-The [citation metadata](CITATION.cff) identify Rodrigo A. Fernández as the author of version 7.5.3. A research citation should identify the version used for the analysis and include its version-specific DOI when available.
+Fernández, R. A. (2026). *GLOFITOS: Glacial lake outburst flood detection from river-level and lake-area time series* (Version v7.5.3) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25797512](https://doi.org/10.5281/zenodo.25797512)
+
+[Machine-readable citation](CITATION.cff)
 
 ## Licence
 
